@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Budgeting</title>
-    <!-- PWA Budgeting - revisi 058 -->
+    <!-- PWA Budgeting - revisi 059 -->
     <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
@@ -664,11 +664,7 @@
                             <option value="11">November</option>
                             <option value="12">Desember</option>
                         </select>
-                        <select id="desktop-global-year" onchange="handleGlobalPeriodChange('desktop-global-month', 'desktop-global-year')" class="bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none" aria-label="Tahun periode global">
-                            <option value="2026">2026</option>
-                            <option value="2025">2025</option>
-                            <option value="2024">2024</option>
-                        </select>
+                        <select id="desktop-global-year" onchange="handleGlobalPeriodChange('desktop-global-month', 'desktop-global-year')" class="bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none" aria-label="Tahun periode global"></select>
                     </div>
 
                     <div class="flex items-center space-x-5">
@@ -724,11 +720,7 @@
                                         <option value="11">November</option>
                                         <option value="12">Desember</option>
                                     </select>
-                                    <select id="filter-home-year" onchange="handleGlobalPeriodChange('filter-home-month', 'filter-home-year')" class="w-full sm:w-auto p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none">
-                                        <option value="2026">2026</option>
-                                        <option value="2025">2025</option>
-                                        <option value="2024">2024</option>
-                                    </select>
+                                    <select id="filter-home-year" onchange="handleGlobalPeriodChange('filter-home-month', 'filter-home-year')" class="w-full sm:w-auto p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none"></select>
                                 </div>
                             </div>
                         </div>
@@ -803,11 +795,7 @@
                                         <option value="11">November</option>
                                         <option value="12">Desember</option>
                                     </select>
-                                    <select id="filter-budget-year" onchange="handleGlobalPeriodChange('filter-budget-month', 'filter-budget-year')" class="w-full sm:w-auto p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none">
-                                        <option value="2026">2026</option>
-                                        <option value="2025">2025</option>
-                                        <option value="2024">2024</option>
-                                    </select>
+                                    <select id="filter-budget-year" onchange="handleGlobalPeriodChange('filter-budget-month', 'filter-budget-year')" class="w-full sm:w-auto p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none"></select>
                                 </div>
                             </div>
                         </div>
@@ -862,11 +850,7 @@
                                 <option value="11">November</option>
                                 <option value="12">Desember</option>
                             </select>
-                            <select id="filter-tx-year" onchange="syncDesktopTxFilter()" class="p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none">
-                                <option value="2026">2026</option>
-                                <option value="2025">2025</option>
-                                <option value="2024">2024</option>
-                            </select>
+                            <select id="filter-tx-year" onchange="syncDesktopTxFilter()" class="p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none"></select>
                         </div>
                     </div>
 
@@ -906,11 +890,7 @@
                                     <option value="11">November</option>
                                     <option value="12">Desember</option>
                                 </select>
-                                <select id="filter-tx-year-mobile" onchange="syncMobileTxFilter()" class="w-full p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none">
-                                        <option value="2026">2026</option>
-                                    <option value="2025">2025</option>
-                                    <option value="2024">2024</option>
-                                </select>
+                                <select id="filter-tx-year-mobile" onchange="syncMobileTxFilter()" class="w-full p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none"></select>
                             </div>
                         </div>
                     </div>
@@ -984,11 +964,7 @@
                                     <option value="11">November</option>
                                     <option value="12">Desember</option>
                                 </select>
-                                <select id="filter-rekap-year" onchange="handleGlobalPeriodChange('filter-rekap-month', 'filter-rekap-year')" class="w-full sm:w-auto p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none">
-                                        <option value="2026">2026</option>
-                                    <option value="2025">2025</option>
-                                    <option value="2024">2024</option>
-                                </select>
+                                <select id="filter-rekap-year" onchange="handleGlobalPeriodChange('filter-rekap-month', 'filter-rekap-year')" class="w-full sm:w-auto p-3 bg-slate-50 border-none rounded-xl text-xs font-semibold focus:ring-2 focus:ring-blue-500 outline-none"></select>
                                 <button type="button" onclick="printFullReport()" class="rekap-period-print hidden sm:flex lg:hidden bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-md items-center gap-2 transition-all">
                                     <i class="fa-solid fa-print"></i> <span>Cetak Laporan</span>
                                 </button>
@@ -1124,6 +1100,28 @@
         </div>
     </div>
 
+    <!-- MODAL TAMBAH TAHUN -->
+    <div id="add-year-modal" class="delete-confirm-overlay no-print" role="dialog" aria-modal="true" aria-labelledby="add-year-title" onclick="if (event.target === this) closeAddYearModal()">
+        <div class="delete-confirm-card">
+            <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-4">
+                <i class="fa-solid fa-calendar-plus text-lg"></i>
+            </div>
+            <h3 id="add-year-title" class="text-lg font-bold text-slate-800 mb-2">Tambah Tahun</h3>
+            <p class="text-sm text-slate-500 leading-relaxed mb-4">Masukkan tahun 4 digit untuk membuka periode perencanaan budget atau riwayat.</p>
+            <form id="add-year-form" onsubmit="submitAddYearModal(event)" novalidate>
+                <div class="mb-5">
+                    <label for="add-year-input" class="block text-[10px] font-bold text-slate-400 uppercase mb-1.5 ml-1">Tahun (4 digit)</label>
+                    <input type="number" id="add-year-input" inputmode="numeric" min="2000" max="2099" step="1" placeholder="Contoh: 2027" required class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-2xl text-sm font-bold text-slate-800 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
+                    <p id="add-year-error" class="text-xs font-semibold text-rose-600 mt-1.5 hidden"></p>
+                </div>
+                <div class="flex gap-3">
+                    <button type="button" onclick="closeAddYearModal()" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-2xl transition">Batal</button>
+                    <button id="add-year-submit-button" type="submit" class="flex-1 mandiri-gradient text-white font-bold py-3 rounded-2xl shadow-md transition">Tambah</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
     <!-- TEMPLATE KHUSUS PRINT -->
     <div id="print-report" aria-hidden="true"></div>
 
@@ -1146,6 +1144,9 @@
         let currentMobileBalanceValue = 0;
         let globalPeriodMonth = '';
         let globalPeriodYear = '';
+        const ADD_YEAR_OPTION_VALUE = '__add_year__';
+        const customSessionYears = new Set();
+        let pendingAddYearMonth = '';
         let apiBridgeFrame = null;
         let apiBridgeTargetWindow = null;
         let apiBridgeChannel = '';
@@ -1243,6 +1244,14 @@
             document.addEventListener('visibilitychange', () => {
                 if (!document.hidden) refreshSharedData(true);
             });
+            document.addEventListener('keydown', event => {
+                if (event.key === 'Escape') {
+                    const addYearModal = document.getElementById('add-year-modal');
+                    if (addYearModal && addYearModal.classList.contains('show')) {
+                        closeAddYearModal();
+                    }
+                }
+            });
             checkLoginState();
         };
 
@@ -1270,16 +1279,110 @@
             return { year, month, day };
         }
 
+        function getRealDataYears() {
+            const yearSet = new Set();
+
+            (transactions || []).forEach(tx => {
+                const y = String(tx && tx.date ? tx.date : '').slice(0, 4);
+                if (/^\d{4}$/.test(y)) yearSet.add(y);
+            });
+
+            (budgets || []).forEach(b => {
+                const period = getBudgetItemPeriod(b);
+                const y = String(period || '').slice(0, 4);
+                if (/^\d{4}$/.test(y)) yearSet.add(y);
+            });
+
+            return yearSet;
+        }
+
+        function getAvailableYears(extraYears = []) {
+            const current = getCurrentWitPeriodParts();
+            const yearSet = getRealDataYears();
+
+            if (/^\d{4}$/.test(current.year)) {
+                yearSet.add(current.year);
+                // Cara A: otomatis tampilkan tahun berikutnya mulai bulan Desember
+                if (current.month === '12') {
+                    yearSet.add(String(Number(current.year) + 1));
+                }
+            }
+
+            customSessionYears.forEach(y => {
+                if (/^\d{4}$/.test(y)) yearSet.add(y);
+            });
+
+            (extraYears || []).forEach(y => {
+                const cleaned = String(y || '').trim();
+                if (/^\d{4}$/.test(cleaned)) yearSet.add(cleaned);
+            });
+
+            return Array.from(yearSet).sort((a, b) => Number(b) - Number(a));
+        }
+
+        function populateYearSelect(selectElement, years) {
+            if (!selectElement) return;
+            const currentValue = selectElement.value;
+            const hasAllOption = Boolean(selectElement.querySelector('option[value="all"]'));
+            const allText = hasAllOption ? selectElement.querySelector('option[value="all"]').textContent : 'Semua Tahun';
+
+            selectElement.innerHTML = '';
+
+            if (hasAllOption) {
+                const allOpt = document.createElement('option');
+                allOpt.value = 'all';
+                allOpt.textContent = allText;
+                selectElement.appendChild(allOpt);
+            }
+
+            years.forEach(year => {
+                const opt = document.createElement('option');
+                opt.value = year;
+                opt.textContent = year;
+                selectElement.appendChild(opt);
+            });
+
+            const addOpt = document.createElement('option');
+            addOpt.value = ADD_YEAR_OPTION_VALUE;
+            addOpt.textContent = '+ Tambah Tahun...';
+            selectElement.appendChild(addOpt);
+
+            if (currentValue && currentValue !== ADD_YEAR_OPTION_VALUE && selectElement.querySelector(`option[value="${currentValue}"]`)) {
+                selectElement.value = currentValue;
+            }
+        }
+
+        function refreshYearSelectOptions(extraYears = []) {
+            const years = getAvailableYears([globalPeriodYear, ...extraYears]);
+            GLOBAL_PERIOD_FILTER_PAIRS.forEach(([, yearId]) => {
+                const yearSelect = document.getElementById(yearId);
+                if (!yearSelect) return;
+                populateYearSelect(yearSelect, years);
+                if (globalPeriodYear && yearSelect.querySelector(`option[value="${globalPeriodYear}"]`)) {
+                    yearSelect.value = globalPeriodYear;
+                }
+            });
+            return years;
+        }
+
         function ensureYearOption(selectElement, year) {
-            if (!selectElement || selectElement.querySelector(`option[value="${year}"]`)) return;
+            const normalizedYear = String(year || '').trim();
+            if (!selectElement || !/^\d{4}$/.test(normalizedYear)) return;
+            if (selectElement.querySelector(`option[value="${normalizedYear}"]`)) return;
 
             const option = document.createElement('option');
-            option.value = year;
-            option.textContent = year;
+            option.value = normalizedYear;
+            option.textContent = normalizedYear;
 
-            const allOption = selectElement.querySelector('option[value="all"]');
-            if (allOption && allOption.nextSibling) {
-                selectElement.insertBefore(option, allOption.nextSibling);
+            const targetYearNum = Number(normalizedYear);
+            const options = Array.from(selectElement.options);
+            const insertBeforeOpt = options.find(opt => {
+                if (opt.value === ADD_YEAR_OPTION_VALUE) return true;
+                return /^\d{4}$/.test(opt.value) && Number(opt.value) < targetYearNum;
+            });
+
+            if (insertBeforeOpt) {
+                selectElement.insertBefore(option, insertBeforeOpt);
             } else {
                 selectElement.appendChild(option);
             }
@@ -1305,6 +1408,7 @@
             const normalized = normalizeGlobalPeriod(month, year);
             globalPeriodMonth = normalized.month;
             globalPeriodYear = normalized.year;
+            refreshYearSelectOptions([normalized.year]);
 
             GLOBAL_PERIOD_FILTER_PAIRS.forEach(([monthId, yearId]) => {
                 const monthSelect = document.getElementById(monthId);
@@ -1334,10 +1438,96 @@
             setDefaultFilterPeriods();
         }
 
+        function openAddYearModal() {
+            const modal = document.getElementById('add-year-modal');
+            const input = document.getElementById('add-year-input');
+            const errorEl = document.getElementById('add-year-error');
+            if (!modal || !input) return;
+
+            const existingYears = getAvailableYears();
+            const maxYear = existingYears.length ? Math.max(...existingYears.map(Number)) : Number(getCurrentWitPeriodParts().year);
+            const suggestedYear = Math.min(2099, maxYear + 1);
+
+            input.value = String(suggestedYear);
+            if (errorEl) {
+                errorEl.textContent = '';
+                errorEl.classList.add('hidden');
+            }
+
+            modal.classList.add('show');
+            setTimeout(() => {
+                input.focus();
+                input.select();
+            }, 30);
+        }
+
+        function closeAddYearModal() {
+            const modal = document.getElementById('add-year-modal');
+            const errorEl = document.getElementById('add-year-error');
+            if (modal) modal.classList.remove('show');
+            if (errorEl) {
+                errorEl.textContent = '';
+                errorEl.classList.add('hidden');
+            }
+            pendingAddYearMonth = '';
+            if (globalPeriodYear) {
+                GLOBAL_PERIOD_FILTER_PAIRS.forEach(([, yearId]) => {
+                    const yearSelect = document.getElementById(yearId);
+                    if (yearSelect && yearSelect.querySelector(`option[value="${globalPeriodYear}"]`)) {
+                        yearSelect.value = globalPeriodYear;
+                    }
+                });
+            }
+        }
+
+        function submitAddYearModal(event) {
+            event.preventDefault();
+            const input = document.getElementById('add-year-input');
+            const errorEl = document.getElementById('add-year-error');
+            const rawValue = String(input ? input.value : '').trim();
+
+            if (!/^\d{4}$/.test(rawValue)) {
+                if (errorEl) {
+                    errorEl.textContent = 'Masukkan tahun 4 digit yang valid (contoh: 2027).';
+                    errorEl.classList.remove('hidden');
+                }
+                if (input) input.focus();
+                return;
+            }
+
+            const yearNum = Number(rawValue);
+            if (yearNum < 2000 || yearNum > 2099) {
+                if (errorEl) {
+                    errorEl.textContent = 'Tahun harus berada di rentang 2000 sampai 2099.';
+                    errorEl.classList.remove('hidden');
+                }
+                if (input) input.focus();
+                return;
+            }
+
+            const alreadyExists = getAvailableYears().includes(rawValue);
+            const targetMonth = pendingAddYearMonth || globalPeriodMonth || getCurrentWitPeriodParts().month;
+            customSessionYears.add(rawValue);
+            closeAddYearModal();
+            applyGlobalPeriodToControls(targetMonth, rawValue);
+            updateAllPeriodLabels();
+            renderCurrentTab();
+            showToast(alreadyExists ? `Periode diubah ke tahun ${rawValue}.` : `Tahun ${rawValue} siap digunakan.`, 'success');
+        }
+
         function handleGlobalPeriodChange(monthSelectorId, yearSelectorId) {
             const monthSelect = document.getElementById(monthSelectorId);
             const yearSelect = document.getElementById(yearSelectorId);
             if (!monthSelect || !yearSelect) return;
+
+            if (yearSelect.value === ADD_YEAR_OPTION_VALUE) {
+                pendingAddYearMonth = monthSelect.value || globalPeriodMonth;
+                if (globalPeriodYear && yearSelect.querySelector(`option[value="${globalPeriodYear}"]`)) {
+                    yearSelect.value = globalPeriodYear;
+                }
+                openAddYearModal();
+                return;
+            }
 
             applyGlobalPeriodToControls(monthSelect.value, yearSelect.value);
             updateAllPeriodLabels();
@@ -1764,6 +1954,9 @@
             lastDataSignature = '';
             mobileBalanceVisible = false;
             currentMobileBalanceValue = 0;
+            customSessionYears.clear();
+            pendingAddYearMonth = '';
+            closeAddYearModal();
             addTransactionSnapshot = '';
             editTransactionSnapshot = '';
             updateMobileBalanceDisplay();
@@ -2015,7 +2208,8 @@
             const active = document.activeElement;
             const modal = document.getElementById('modal');
             const editModal = document.getElementById('edit-modal');
-            const isModalOpen = (modal && !modal.classList.contains('hidden')) || (editModal && !editModal.classList.contains('hidden'));
+            const addYearModal = document.getElementById('add-year-modal');
+            const isModalOpen = (modal && !modal.classList.contains('hidden')) || (editModal && !editModal.classList.contains('hidden')) || (addYearModal && addYearModal.classList.contains('show'));
             const isTyping = active && ['INPUT', 'TEXTAREA', 'SELECT'].includes(active.tagName);
             return isModalOpen || isTyping || swipeDeleteState;
         }
@@ -2049,6 +2243,7 @@
                     lastDataSignature = nextSignature;
                     if (currentUser) sessionStorage.setItem('ckp_user', JSON.stringify(currentUser));
                     updateUserUI();
+                    refreshYearSelectOptions();
                     renderCurrentTab();
                 }
                 if (!silent) showToast('Data sudah diperbarui.', 'info');
@@ -2727,6 +2922,7 @@
                 budgets = result.budgets || [];
                 transactions = result.transactions || transactions;
                 updateDataSignature();
+                refreshYearSelectOptions();
                 renderBudget();
                 if (currentTab === 'rekap') renderRekap();
                 showToast(result.message || 'Budget bulanan berhasil disimpan.', 'success');
@@ -2757,6 +2953,7 @@
                 budgets = result.budgets || [];
                 transactions = result.transactions || transactions;
                 updateDataSignature();
+                refreshYearSelectOptions();
                 renderBudget();
                 if (currentTab === 'rekap') renderRekap();
                 showToast(result.message || `Budget ${previousPeriod} berhasil disalin ke ${period}.`, 'success');
@@ -2796,6 +2993,7 @@
                 budgets = result.budgets || budgets;
                 transactions = result.transactions || [];
                 updateDataSignature();
+                refreshYearSelectOptions();
                 closeModal();
                 e.target.reset();
                 setTxDateDefaults();
@@ -2975,6 +3173,7 @@
                 budgets = result.budgets || budgets;
                 transactions = result.transactions || [];
                 updateDataSignature();
+                refreshYearSelectOptions();
                 closeEditModal();
                 renderCurrentTab();
                 showToast(result.message || 'Transaksi berhasil diperbarui.', 'success');
@@ -3009,6 +3208,7 @@
                 budgets = result.budgets || budgets;
                 transactions = result.transactions || [];
                 updateDataSignature();
+                refreshYearSelectOptions();
                 closeDeleteConfirm();
                 renderCurrentTab();
                 showToast(result.message || 'Transaksi berhasil dihapus.', 'success');
